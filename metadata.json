@@ -1,0 +1,5 @@
+{
+  "name": "AI Resume Builder",
+  "description": "Craft a professional, ATS-friendly resume with the help of AI. Input your details, get a live preview, and generate a polished resume tailored to your target role using the Gemini API.",
+  "requestFramePermissions": []
+}
